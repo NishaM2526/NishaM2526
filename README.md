@@ -211,19 +211,7 @@ Python • TensorFlow • Keras • NLTK • Scikit-learn • Streamlit
 
 ---
 
-## 📈 GitHub Stats
 
-> Add these after creating your profile README.
-
-```markdown
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NishaM2526&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NishaM2526&layout=compact)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=NishaM2526)
-```
-
----
 
 ## ⭐ Career Objective
 
